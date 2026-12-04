@@ -1,6 +1,6 @@
 {
   "name": "oct-hello-world",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Community project. OCT Hello World template extension. Not officially supported by Red Hat.",
   "private": true,
   "license": "Apache-2.0",
@@ -40,7 +40,7 @@
   },
   "consolePlugin": {
     "name": "oct-hello-world",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "displayName": "Hello World",
     "description": "OCT Hello World template extension",
     "exposedModules": {
