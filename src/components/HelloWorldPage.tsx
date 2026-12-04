@@ -1,5 +1,6 @@
 import React, { FC } from 'react';
 import { useTranslation } from 'react-i18next';
+import { useNavigate } from 'react-router-dom-v5-compat';
 import {
   K8sResourceCommon,
   ListPageHeader,
@@ -49,9 +50,9 @@ const HelloWorldPage: FC = () => {
 
   const ocpVersion = cvLoaded && !cvError ? cv?.status?.desired?.version : undefined;
 
-  const goManagementHub = () => {
-    window.location.href = '/community-tools/management';
-  };
+  // Navigate inside the console (React Router); window.location would reload the whole console.
+  const navigate = useNavigate();
+  const goManagementHub = () => navigate('/community-tools/management');
 
   return (
     <>
@@ -59,6 +60,7 @@ const HelloWorldPage: FC = () => {
         <Breadcrumb>
           <BreadcrumbItem
             component="a"
+            to="/community-tools/management"
             onClick={(e) => {
               e.preventDefault();
               goManagementHub();
