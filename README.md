@@ -56,7 +56,8 @@ that is what the storefront's generated manifests for a plugin-only tool expect.
 
 ## Test on your own cluster
 
-`deploy/install.yaml` installs the plugin by hand on a test cluster (the storefront doesn't use it). See
+`deploy/install.yaml` installs the plugin by hand on a test cluster. Hello World's releases also render it into
+`deploy/bundle.yaml`, which the storefront installs; a copy of this repository doesn't need that (AGENTS.md). See
 [CONTRIBUTING.md](CONTRIBUTING.md). Do not `oc apply` on a cluster you don't own.
 
 ## Conventions
@@ -67,7 +68,7 @@ that is what the storefront's generated manifests for a plugin-only tool expect.
 | i18n namespace | `plugin__oct-hello-world` |
 | CSS prefix | `hw-` |
 | PatternFly | 6 (from `@patternfly/react-core`; no PatternFly CSS imports) |
-| Image tag | `<semver>-ocp<major.minor>` (e.g. `1.0.0-ocp4.22`), both `-ocp4.21` and `-ocp4.22` |
+| Image tag | `<semver>-ocp<major.minor>` (e.g. `1.0.1-ocp4.22`), both `-ocp4.21` and `-ocp4.22` |
 | Route | `/community-tools/management/hello-world` |
 
 See `AGENTS.md` for the details and `.cursor/rules/` for the rules coding assistants follow.
