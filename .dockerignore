@@ -1,0 +1,11 @@
+# Keep the plugin image build to what webpack needs: no dependencies or output from the
+# host, no Git data, and no backend/ (an extension's Go backend has its own image, built
+# with backend/ as the context).
+node_modules
+dist
+.git
+.yarn/cache
+.yarn/install-state.gz
+backend
+deploy
+*.tgz
