@@ -30,7 +30,7 @@ ConsolePlugin `oct-hello-world`.
 2. Replace `AGENTS.md` with the one in oct-storefront
    [`docs/extension-template/`](https://github.com/openshift-community-tools/oct-storefront/tree/main/docs/extension-template)
    and fill in its placeholders. Write your own `README.md` (the template's README says what it covers).
-   Keep `.cursor/rules/` (the template's rules) unchanged, `SECURITY.md`, `LICENSE`, `.dockerignore` and `.github/`
+   Keep `SECURITY.md`, `LICENSE`, `.dockerignore` and `.github/`
    (CI and the pull request template; with a `backend/`, add the Go job from the guide's section 3.1).
 3. Replace `HelloWorldPage` with your pages. Register them as routes under `/community-tools/<category>/<name>`.
 4. A tool that needs a backend or companions takes `backend/` and the `deploy/` manifests from the template too,
@@ -71,7 +71,7 @@ that is what the storefront's generated manifests for a plugin-only tool expect.
 | Image tag | `<semver>-ocp<major.minor>` (e.g. `1.0.1-ocp4.22`), both `-ocp4.21` and `-ocp4.22` |
 | Route | `/community-tools/management/hello-world` |
 
-See `AGENTS.md` for the details and `.cursor/rules/` for the rules coding assistants follow.
+See `AGENTS.md` for the details and the rules coding assistants follow.
 
 ## Security
 
