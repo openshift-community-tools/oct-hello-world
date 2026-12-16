@@ -18,7 +18,7 @@ This repository is an OCT extension. Build and release it as the guide says: **[
 Follow the guide's [step by step](https://github.com/openshift-community-tools/oct-storefront/blob/main/docs/extension-standard.md#3-step-by-step-from-zero-to-installed). In short:
 
 1. Copy this repository into a new one named `oct-<name>` and rename `oct-hello-world` everywhere: `package.json` (`name`, `consolePlugin.name`), `console-extensions.json` (route), `locales/en/plugin__oct-<name>.json`, the `t()` namespace in `src/`, `deploy/install.yaml`, the CSS prefix `hw-`.
-2. Replace only `AGENTS.md` with oct-storefront [`docs/extension-template/`](https://github.com/openshift-community-tools/oct-storefront/tree/main/docs/extension-template)'s and fill in its placeholders; write your own `README.md` (the template's README says what it covers). `.cursor/rules/` here is the template's set: keep it unchanged. Keep `SECURITY.md`, `LICENSE` (Apache-2.0), `.dockerignore` and `.github/`, and adapt `CONTRIBUTING.md`. Delete `deploy/bundle.yaml` (Hello World's release bundle) and the `module-bundle` job in `.github/workflows/ci.yml` (and its tag trigger), unless your tool publishes its own bundle from the organization (then set its `tool:` to your id).
+2. Replace only `AGENTS.md` with oct-storefront [`docs/extension-template/`](https://github.com/openshift-community-tools/oct-storefront/tree/main/docs/extension-template)'s and fill in its placeholders; write your own `README.md` (the template's README says what it covers). Keep `SECURITY.md`, `LICENSE` (Apache-2.0), `.dockerignore` and `.github/`, and adapt `CONTRIBUTING.md`. Delete `deploy/bundle.yaml` (Hello World's release bundle) and the `module-bundle` job in `.github/workflows/ci.yml` (and its tag trigger), unless your tool publishes its own bundle from the organization (then set its `tool:` to your id).
 3. **Plugin-only tool:** nothing else to add; `deploy/install.yaml` only serves to install it by hand on a test cluster. (Hello World itself releases it as a module-owned bundle; a plugin-only tool may do the same once its repository is in the organization.)
 4. **Plugin plus a backend or companions:** take `backend/` and the split `deploy/` manifests from the template (they replace `deploy/install.yaml`), and release a module-owned `deploy/bundle.yaml`. Such tools live in the `openshift-community-tools` organization: if your repository is elsewhere, open an issue in oct-storefront and maintainers can host it.
 5. **Catalog entry:** a pull request to oct-storefront adding `catalog/tools/oct-<name>.yaml`; the template's `catalog/tools/oct-example.yaml` is the example. Or skip the catalog and add the tool on one cluster as an external extension (see `oct-hello-external`).
@@ -50,7 +50,7 @@ Follow the guide's [step by step](https://github.com/openshift-community-tools/o
 - **Keep it minimal:** this is the example new authors copy.
 - **Don't apply anything to a cluster, push images or push tags unless asked.** Add succeeding doesn't mean the plugin runs: check the pod.
 
-Security: oct-storefront `docs/security-model.md` and `.cursor/rules/oct-security.mdc`. This plugin is level `plugin`. Report vulnerabilities privately (`SECURITY.md`).
+Security: oct-storefront `docs/security-model.md` and the guide's [Security](https://github.com/openshift-community-tools/oct-storefront/blob/main/docs/extension-standard.md#security) section. This plugin is level `plugin`. Report vulnerabilities privately (`SECURITY.md`).
 
 ## Build and verify
 
